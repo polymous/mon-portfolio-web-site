@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Personnel</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #4e54c8;
+            --secondary-color: #8f94fb;
+            --dark-color: #333;
+            --light-color: #f8f9fa;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--dark-color);
+        }
+        
+        .hero-section {
+            background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 100px 0;
+        }
+        
+        .section-padding {
+            padding: 80px 0;
+        }
+        
+        .skill-item {
+            margin-bottom: 15px;
+        }
+        
+        .progress {
+            height: 10px;
+            border-radius: 5px;
+        }
+        
+        .project-card {
+            transition: transform 0.3s;
+            height: 100%;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .bg-light-custom {
+            background-color: #f8f9fa;
+        }
+        
+        .social-icon {
+            font-size: 1.5rem;
+            margin-right: 15px;
+            color: var(--primary-color);
+        }
+        
+        .nav-link {
+            font-weight: 500;
+        }
+        
+        .navbar-brand {
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+        
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">DORCINE Paulder</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#accueil">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#apropos">À propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#competences">Compétences</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projets">Projets</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold mb-3">Je suis Paulder,</h1>
+            <p class="lead mb-4">Développeur Full Stack et Ingénirieur des données en formation passionné par le web et le design !</p>
+            <a href="#projets" class="btn btn-light btn-lg px-4">Voir mes projets</a>
+        </div>
+    </section>
+
+    <!-- À propos Section -->
+    <section id="apropos" class="section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="mb-4">À propos de moi</h2>
+                    <p class="lead">Je m'appelle Paulder DORCINE, je suis Haïtien, actuellement en formation en Ingénierie des données et passionné par le développement Full Stack.</p>
+                    <p>Mon parcours combine à la fois la programmation (HTML, CSS, JavaScript, Java, SQL, Bootstrap, Git), l'analyse de données (PowerBI, PowerApps, Excel) et le réseau (MTA, Cisco Packet Tracer).</p>
+                    <p>En parallèle, je possède une solide expérience en tant que traducteur, interprète et transcripteur, travaillant couramment en français, anglais et créole haïtien. Cette double compétence technique et linguistique me permet de bâtir des solutions numériques tout en communiquant efficacement dans des contextes variés.</p>
+                     <p>J'ai déjà réalisé plusieurs projets académiques et créatifs, comme un catalogue de films en Java/Spring/JavaFX, un site web scolaire pour le Ministère du Tourisme en Haïti, et le projet narratif “Le Nexus” que je développe en parallèle.
+
+Mon objectif est de mettre mes compétences techniques et linguistiques au service de projets ambitieux, innovants et accessibles à un large public.</p>
+                    <a href="#" class="btn btn-primary mt-3">Télécharger mon CV</a>
+                </div>
+                <div class="col-lg-6 text-center mt-5 mt-lg-0 rounded project-card">
+                   <img src="images/paulder.jpg" alt="Photo de Paulder DORCINE" style="width:400px; height: 370px; border-radius:50%;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compétences Section -->
+    <section id="competences" class="section-padding bg-light-custom">
+        <div class="container">
+            <h2 class="text-center mb-5">Mes Compétences</h2>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <h4 class="mb-4">Compétences Techniques</h4>
+                    
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between">
+                            <span>HTML/CSS</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between">
+                            <span>JavaScript</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between">
+                            <span>Java</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 70%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between">
+                            <span>SQL</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 mt-4 mt-md-0">
+                    <h4 class="mb-4">Autres Compétences</h4>
+                    
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between">
+                            <span>PowerBI / PowerApps</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between">
+                            <span>Réseaux (Cisco)</span>
+                            <span>65%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 65%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between">
+                            <span>Git</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between">
+                            <span>Bootstrap</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 85%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-12">
+                    <h4 class="mb-4">Compétences Linguistiques</h4>
+                    <div class="d-flex flex-wrap gap-3">
+                        <span class="badge bg-primary p-2">Français (Bilingue)</span>
+                        <span class="badge bg-primary p-2">Anglais (Bilingue)</span>
+                        <span class="badge bg-primary p-2">Créole Haïtien (Langue maternelle)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projets Section -->
+    <section id="projets" class="section-padding">
+        <div class="container">
+            <h2 class="text-center mb-5">Mes Projets</h2>
+            
+            <div class="row g-4">               
+                <!-- Projet 1-->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card h-100 shadow-sm">
+                        <img src="images/films.jpg" class="card-img-top" alt="Catalogue de films">
+                        <div class="card-body">
+                            <h5 class="card-title">Catalogue de films</h5>
+                            <p class="card-text">Application de catalogue de films développée avec Java, Spring et JavaFX dans le cadre d'un projet scolaire.</p>
+                            <div class="mb-3">
+                                <span class="badge bg-secondary">#java</span>
+                                <span class="badge bg-secondary">#spring</span>
+                                <span class="badge bg-secondary">#javafx</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-primary">Voir le projet</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projet 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card h-100 shadow-sm">
+                        <img src="images/citadelle.jpg" class="card-img-top" alt="Site Tourisme">
+                        <div class="card-body">
+                            <h5 class="card-title">Site web pour le Ministère du Tourisme</h5>
+                            <p class="card-text">Site web développé pour le Ministère du Tourisme en Haïti dans le cadre d'un projet scolaire.</p>
+                            <div class="mb-3">
+                                <span class="badge bg-secondary">#html</span>
+                                <span class="badge bg-secondary">#css</span>
+                                <span class="badge bg-secondary">#js</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-primary">Voir le projet</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projet 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card h-100 shadow-sm">
+                        <img src="images/bande.jpg" class="card-img-top" alt="Le Nexus">
+                        <div class="card-body">
+                            <h5 class="card-title">Le Nexus</h5>
+                            <p class="card-text">Projet créatif de récits et narration en bande dessinée, mettant en valeur mes compétences en création visuelle.</p>
+                            <div class="mb-3">
+                                <span class="badge bg-secondary">#création</span>
+                                <span class="badge bg-secondary">#bd</span>
+                                <span class="badge bg-secondary">#design</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-primary">Voir le projet</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projet 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card h-100 shadow-sm">
+                        <img src="images/powerbi.jpg" class="card-img-top" alt="Application PowerBI">
+                        <div class="card-body">
+                            <h5 class="card-title">Tableaux de bord PowerBI</h5>
+                            <p class="card-text">Création de tableaux de bord interactifs pour la visualisation de données avec PowerBI.</p>
+                            <div class="mb-3">
+                                <span class="badge bg-secondary">#powerbi</span>
+                                <span class="badge bg-secondary">#data</span>
+                                <span class="badge bg-secondary">#visualisation</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-primary">Voir le projet</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projet 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card h-100 shadow-sm">
+                        <img src="images/cisco.jpg" class="card-img-top" alt="Réseaux Cisco">
+                        <div class="card-body">
+                            <h5 class="card-title">Simulation réseau avec Cisco</h5>
+                            <p class="card-text">Configuration et simulation d'un réseau d'entreprise à l'aide de Cisco Packet Tracer.</p>
+                            <div class="mb-3">
+                                <span class="badge bg-secondary">#cisco</span>
+                                <span class="badge bg-secondary">#réseau</span>
+                                <span class="badge bg-secondary">#mta</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-primary">Voir le projet</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding bg-light-custom">
+        <div class="container">
+            <h2 class="text-center mb-5">Contactez-moi</h2>
+            
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="bg-black p-4 p-md-5 shadow-sm rounded">
+                        <p class="text-center mb-4">Vous avez un projet en tête ? N'hésitez pas à me contacter</p>
+                        
+                        <form>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="name" class="form-label">Nom</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="subject" class="form-label">Sujet</label>
+                                <input type="text" class="form-control" id="subject" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control" id="message" rows="5" required></textarea>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-primary px-4">Envoyer</button>
+                            </div>
+                        </form>
+                    </div>
+                    
+                    <div class="text-center mt-5">
+                        <h4 class="mb-3">Mes coordonnées</h4>
+                        <p>
+                            <i class="fas fa-envelope me-2"></i>
+                            <a href="mailto:padorcine33@gmail.com">padorcine33@gmail.com</a> | 
+                            <a href="mailto:padorcine@uhelp.net">padorcine@uhelp.net</a>
+                        </p>
+                        
+                        <div class="mt-3">
+                            <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <div class="container">
+            <p>&copy; 2025 MonPortfolio. Tous droits réservés.</p>
+            <p>Designed by Paulder DORCINE with Bootstrap/ HTML/ CSS/ JavaScript</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
